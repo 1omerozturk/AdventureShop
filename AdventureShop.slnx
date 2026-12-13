@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AdventureShop.API/AdventureShop.API.csproj" />
+    <Project Path="src/AdventureShop.Application/AdventureShop.Application.csproj" />
+    <Project Path="src/AdventureShop.Domain/AdventureShop.Domain.csproj" />
+    <Project Path="src/AdventureShop.Infrastructure/AdventureShop.Infrastructure.csproj" />
+  </Folder>
+</Solution>
