@@ -6,18 +6,18 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace AdventureShop.API.Controllers
 {
-    [Route("api/[controller]")]
     [ApiController]
+    [Route("api/[controller]")]
     public class AuthController(ISender sender) : ControllerBase
     {
-        [HttpPost]
+        [HttpPost("register")]
         public async Task<IActionResult> Register(RegisterCommand command)
         {
             var result = await sender.Send(command);
             return result.Succeeded ? Ok(result) : BadRequest(result);
         }
 
-        [HttpPost]
+        [HttpPost("login")]
         public async Task<IActionResult> Login(LoginCommand command)
         {
             var result = await sender.Send(command);

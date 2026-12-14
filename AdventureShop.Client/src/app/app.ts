@@ -1,12 +1,13 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { NavbarComponent } from './layout/navbar/navbar.component';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.scss',
-  templateUrl: './app.html',
+  imports: [RouterOutlet, NavbarComponent],
+  template: `
+    <app-navbar />
+    <main class="container"><router-outlet /></main>
+  `,
 })
-export class App {
-  protected readonly title = signal('AdventureShop.Client');
-}
+export class App {}   // sende AppComponent ise adı öyle bırak
